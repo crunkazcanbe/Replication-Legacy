@@ -1,0 +1,11 @@
+apply from: 'gradle/scripts/helpers.gradle'
+
+repositories {
+    mavenLocal() // Must be last for caching to work
+}
+
+dependencies {
+    compileOnly rfg.deobf(files('libs/jei_1.12.2-4.16.1.1013.jar'))
+    compileOnly rfg.deobf(files('libs/TheOneProbe-CE-1.12-1.4.1.jar'))
+    runtimeOnly 'com.cleanroommc:strip-latest-forge-requirements:1.0'
+}

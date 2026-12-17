@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ID ",
+  "IRD",
+  "III"
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:diamond"
+  },
+  "I": {
+   "item": "replication:replica_ingot"
+  },
+  "R": {
+   "type": "forge:ore_dict",
+   "ore": "paneGlass"
+  }
+ },
+ "result": {
+  "item": "replication:identification_chamber",
+  "count": 1
+ }
+}

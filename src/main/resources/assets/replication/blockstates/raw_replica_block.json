@@ -1,0 +1,7 @@
+{
+ "variants": {
+  "normal": {
+   "model": "replication:raw_replica_block"
+  }
+ }
+}

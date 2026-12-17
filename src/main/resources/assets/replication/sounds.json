@@ -1,0 +1,10 @@
+{
+  "terminal_button": {
+    "category": "master",
+    "sounds": [
+      "replication:terminal_button"
+    ],
+    "subtitle": "replication.subtitle.terminal_button",
+    "stream": false
+  }
+}

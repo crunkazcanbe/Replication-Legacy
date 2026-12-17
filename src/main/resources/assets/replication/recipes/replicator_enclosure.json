@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "GGG",
+  "GRG",
+  "GGG"
+ ],
+ "key": {
+  "R": {
+   "item": "replication:replica_ingot"
+  },
+  "G": {
+   "item": "minecraft:stained_glass_pane",
+   "data": 10
+  }
+ },
+ "result": {
+  "item": "replication:replicator_enclosure",
+  "count": 1
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "MM ",
+  "ICG",
+  "III"
+ ],
+ "key": {
+  "C": {
+   "type": "forge:ore_dict",
+   "ore": "chestWood"
+  },
+  "I": {
+   "item": "replication:replica_ingot"
+  },
+  "G": {
+   "item": "minecraft:iron_trapdoor"
+  },
+  "M": {
+   "type": "forge:ore_dict",
+   "ore": "ingotIron"
+  }
+ },
+ "result": {
+  "item": "replication:chip_storage",
+  "count": 1
+ }
+}

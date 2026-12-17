@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "subfacing=north": {
+   "model": "replication:chip_storage"
+  },
+  "subfacing=east": {
+   "model": "replication:chip_storage",
+   "y": 90
+  },
+  "subfacing=south": {
+   "model": "replication:chip_storage",
+   "y": 180
+  },
+  "subfacing=west": {
+   "model": "replication:chip_storage",
+   "y": 270
+  }
+ }
+}

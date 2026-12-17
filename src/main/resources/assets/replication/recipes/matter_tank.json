@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "IGI",
+  "G G",
+  "IGI"
+ ],
+ "key": {
+  "I": {
+   "item": "replication:replica_ingot"
+  },
+  "G": {
+   "type": "forge:ore_dict",
+   "ore": "blockGlass"
+  }
+ },
+ "result": {
+  "item": "replication:matter_tank",
+  "count": 1
+ }
+}

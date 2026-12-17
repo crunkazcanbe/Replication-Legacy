@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "subfacing=north": {
+   "model": "replication:matter_tank"
+  },
+  "subfacing=east": {
+   "model": "replication:matter_tank",
+   "y": 90
+  },
+  "subfacing=south": {
+   "model": "replication:matter_tank",
+   "y": 180
+  },
+  "subfacing=west": {
+   "model": "replication:matter_tank",
+   "y": 270
+  }
+ }
+}

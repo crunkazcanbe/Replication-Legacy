@@ -1,0 +1,11 @@
+[{
+  "modid": "replication",
+  "name": "Replication Legacy",
+  "description": "1.12.2 port of Replication by Buuz135 and Rid (MIT): break items down into matter with the Disintegrator, scan them into patterns with the Identification Chamber, store them in Chip Storage and replicate anything from the Replication Terminal. Matter flows through matter network pipes into matter tanks.",
+  "version": "${mod_version}",
+  "mcversion": "1.12.2",
+  "url": "https://github.com/Buuz135/Replication",
+  "authorList": ["Buuz135", "Rid", "crunkazcanbe (1.12.2 port)"],
+  "credits": "Original Replication code and art: MIT, (c) 2022 Buuz135, Rid. GUI layout follows Titanium (InnovativeOnlineIndustries); no Titanium code is shipped.",
+  "dependencies": []
+}]

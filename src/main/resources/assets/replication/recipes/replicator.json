@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "IP ",
+  "IRM",
+  "III"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:piston"
+  },
+  "I": {
+   "item": "replication:replica_ingot"
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  },
+  "M": {
+   "type": "forge:ore_dict",
+   "ore": "ingotIron"
+  }
+ },
+ "result": {
+  "item": "replication:replicator",
+  "count": 1
+ }
+}

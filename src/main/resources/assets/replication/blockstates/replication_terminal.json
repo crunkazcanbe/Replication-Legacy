@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "subfacing=north": {
+   "model": "replication:replication_terminal"
+  },
+  "subfacing=east": {
+   "model": "replication:replication_terminal",
+   "y": 90
+  },
+  "subfacing=south": {
+   "model": "replication:replication_terminal",
+   "y": 180
+  },
+  "subfacing=west": {
+   "model": "replication:replication_terminal",
+   "y": 270
+  }
+ }
+}

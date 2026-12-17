@@ -1,0 +1,36 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "RBR",
+  "RPR",
+  "RMR"
+ ],
+ "key": {
+  "R": {
+   "item": "replication:replica_ingot"
+  },
+  "P": {
+   "item": "minecraft:paper"
+  },
+  "B": {
+   "item": "minecraft:blaze_powder"
+  },
+  "M": {
+   "item": "minecraft:piston"
+  }
+ },
+ "result": {
+  "item": "replication:matter_blueprint",
+  "count": 1,
+  "nbt": {
+   "Blueprint": {
+    "Item": {
+     "id": "replication:replicator_motor",
+     "Count": 1,
+     "Damage": 0
+    },
+    "Progress": 1.0
+   }
+  }
+ }
+}

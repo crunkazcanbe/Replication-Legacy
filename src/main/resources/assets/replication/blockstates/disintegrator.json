@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "subfacing=north": {
+   "model": "replication:disintegrator"
+  },
+  "subfacing=east": {
+   "model": "replication:disintegrator",
+   "y": 90
+  },
+  "subfacing=south": {
+   "model": "replication:disintegrator",
+   "y": 180
+  },
+  "subfacing=west": {
+   "model": "replication:disintegrator",
+   "y": 270
+  }
+ }
+}

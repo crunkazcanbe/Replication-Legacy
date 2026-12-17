@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ITG",
+  "ITG",
+  "III"
+ ],
+ "key": {
+  "T": {
+   "item": "replication:matter_tank"
+  },
+  "I": {
+   "item": "replication:replica_ingot"
+  },
+  "G": {
+   "type": "forge:ore_dict",
+   "ore": "blockGlass"
+  }
+ },
+ "result": {
+  "item": "replication:disintegrator",
+  "count": 1
+ }
+}

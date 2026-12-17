@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "replication:raw_replica_block"
+  }
+ ],
+ "result": {
+  "item": "replication:raw_replica",
+  "count": 9
+ }
+}

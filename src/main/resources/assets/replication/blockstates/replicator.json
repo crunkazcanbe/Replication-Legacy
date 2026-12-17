@@ -1,0 +1,80 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "subfacing": "north"
+   },
+   "apply": {
+    "model": "replication:replicator",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "subfacing": "north",
+    "has_motor": "true"
+   },
+   "apply": {
+    "model": "replication:replicator_motor",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "subfacing": "east"
+   },
+   "apply": {
+    "model": "replication:replicator",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "subfacing": "east",
+    "has_motor": "true"
+   },
+   "apply": {
+    "model": "replication:replicator_motor",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "subfacing": "south"
+   },
+   "apply": {
+    "model": "replication:replicator",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "subfacing": "south",
+    "has_motor": "true"
+   },
+   "apply": {
+    "model": "replication:replicator_motor",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "subfacing": "west"
+   },
+   "apply": {
+    "model": "replication:replicator",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "subfacing": "west",
+    "has_motor": "true"
+   },
+   "apply": {
+    "model": "replication:replicator_motor",
+    "y": 270
+   }
+  }
+ ]
+}
